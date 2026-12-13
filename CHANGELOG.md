@@ -3,6 +3,7 @@
 All notable changes to `Umbraco.Community.PunkTwoFactor` are documented in this file.
 
 ## [Unreleased]
+- Allowed newer .NET SDKs to build the `net10.0` projects (`global.json` `rollForward: latestMajor`) so `npm test` in `playwright/` works on machines without the .NET 10 SDK.
 
 ## [18.3.2.13] - 2026-12-13
 - Fixed NuGet restore failure (`NU1107`) caused by mismatched `Umbraco.Cms.*` version ranges; all four references are back to `[17.0.0, 19.0.0)` so Umbraco 17 and 18 are both supported.
