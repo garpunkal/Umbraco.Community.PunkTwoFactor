@@ -4,6 +4,11 @@ All notable changes to `Umbraco.Community.PunkTwoFactor` are documented in this 
 
 ## [Unreleased]
 
+## [18.3.2.13] - 2026-12-13
+- Fixed NuGet restore failure (`NU1107`) caused by mismatched `Umbraco.Cms.*` version ranges; all four references are back to `[17.0.0, 19.0.0)` so Umbraco 17 and 18 are both supported.
+- Removed a stray `Umbraco.Cms.Web.Website` `18.4.0` reference from the test project.
+- Updated test and tooling dependencies (`Microsoft.NET.Test.Sdk` `18.13.0`, `xunit.runner.visualstudio` `4.0.2`, `Umbraco.Cms.DevelopmentMode.Backoffice` `18.4.0`, Playwright/ESLint dev dependencies).
+
 ## [18.3.2.12] - 2026-11-27
 - Removed `.NET 11` / Umbraco 19 from CI workflows and `global.json` on `main`; Umbraco 19 support is developed on the `umbraco-19` branch.
 
