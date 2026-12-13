@@ -4,6 +4,13 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # The library deliberately declares a wide Umbraco range ([17.0.0, 19.0.0)).
+      # Dependabot raising these lower bounds would drop Umbraco 17 support.
+      - dependency-name: "Umbraco.Cms.Core"
+      - dependency-name: "Umbraco.Cms.Api.Management"
+      - dependency-name: "Umbraco.Cms.Web.Website"
+      - dependency-name: "Umbraco.Cms.Web.Common"
 
   - package-ecosystem: "npm"
     directory: "/playwright"
